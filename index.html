@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>The 53rd Card</title>
+<meta name="description" content="A multidisciplinary builder's portfolio, dealt as a deck of tarot cards. Draw a card and the site rearranges itself around it.">
+<meta name="theme-color" content="#0a0909">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="fonts/fraunces-normal-300-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="site.css?v=7">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="bar" id="bar">
+  <a class="brand" href="#top" aria-label="The 53rd Card, top"><b>53</b><span>The 53rd Card</span></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#way">Method</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <div class="tools"><button class="tbtn" id="bbtn" type="button">Deck <b id="bcount">0/22</b></button><button class="tbtn mb" id="mbtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button><button class="tog" id="theme" type="button" aria-label="Switch between the black and the white theme"></button></div>
+</header>
+<div class="menu" id="menu" role="dialog" aria-label="Menu"><button class="tbtn x" id="mx" type="button">Close</button></div>
+
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Draw a card"></div>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Introduction">
+  <div class="wrap">
+    <div><p class="lab" id="hlab"></p><h1 id="hh1"></h1><p class="read" id="hread"></p>
+      <div class="go"><a class="u" href="#work">See the work</a><a class="u" href="#about">About me</a><button class="u" id="hdraw" type="button" style="font:500 11px var(--sans);letter-spacing:.16em;text-transform:uppercase">Draw again</button></div></div>
+    <div class="mine" id="mine"></div>
+  </div>
+</section>
+
+<section class="s" id="play"><div class="wrap">
+  <div class="head"><p class="lab">Disciplines</p><h2>Seven rooms, <em>one lab.</em></h2><p>Seven disciplines. Pick one.</p></div>
+  <div class="rooms"><ul class="rlist" id="rlist" role="tablist" aria-label="Disciplines"></ul><div class="room" id="room" role="tabpanel" aria-live="polite"></div></div>
+</div></section>
+
+<section class="s" id="work"><div class="wrap">
+  <div class="head"><p class="lab">Work</p><h2>Selected <em>work.</em></h2><p>Each labelled for what it is, and what my part was.</p></div>
+  <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+  <ul class="idx" id="idx"></ul><div class="pv" id="pv" aria-hidden="true"></div>
+</div></section>
+
+<section class="s" id="way"><div class="wrap">
+  <div class="head"><p class="lab">Method</p><h2>The way I <em>approach</em> things.</h2><p>Seven moves on an unfamiliar problem.</p></div>
+  <div class="stages" id="stages" role="tablist" aria-label="Method stages"></div><div class="stage" id="stage" role="tabpanel" aria-live="polite"></div>
+</div></section>
+
+<section class="s" id="map"><div class="wrap">
+  <div class="head"><p class="lab">Skills</p><h2>What I can <em>actually</em> do.</h2><p>How each skill has actually been used.</p></div>
+  <div class="map"><div><div id="groups"></div><div class="legend lab"><span><i class="a"></i>Professional</span><span><i class="b"></i>Shipped in a project</span><span><i class="c"></i>Learning</span></div></div><aside class="cap" id="cap" aria-live="polite"></aside></div>
+</div></section>
+
+<section class="s" id="log"><div class="wrap">
+  <div class="head"><p class="lab">Log</p><h2>Small builds, <em>failed</em> ones too.</h2><p>Dead ends included.</p></div>
+  <ol class="log" id="logl"></ol>
+</div></section>
+
+<section class="s" id="exploring"><div class="wrap">
+  <div class="head"><p class="lab">Now</p><h2>Not finished <em>learning.</em></h2><p>Learning, not claims of expertise.</p></div>
+  <div class="expl" id="expl"></div>
+</div></section>
+
+<section class="s" id="about"><div class="wrap">
+  <div class="head"><p class="lab">About</p><h2>One <em>curiosity,</em> many tools.</h2></div>
+  <div class="ab"><div class="big" id="abt"></div><aside><dl id="abd"></dl></aside></div>
+</div></section>
+
+<section class="s contact" id="contact"><div class="wrap">
+  <p class="lab">Contact</p>
+  <h2>Have an <em>interesting</em> problem?</h2>
+  <div class="cgrid">
+    <div><p>An engineering challenge, an automation, an experience, or an idea nobody has figured out yet. I&rsquo;d love to hear it.</p><ul class="links" id="clinks"></ul></div>
+    <form class="f" id="cf" novalidate>
+      <label><span class="lab">Name</span><input name="name" autocomplete="name" required maxlength="80"><span class="err" data-e="name"></span></label>
+      <label><span class="lab">Email</span><input name="email" type="email" autocomplete="email" required maxlength="120"><span class="err" data-e="email"></span></label>
+      <label><span class="lab">What kind of conversation</span><select name="kind"><option>An engineering challenge</option><option>Automation or AI</option><option>A website or digital experience</option><option>Design or visual work</option><option>Freelance enquiry</option><option>Something else</option></select></label>
+      <label><span class="lab">The problem</span><textarea name="msg" required maxlength="1200"></textarea><span class="err" data-e="msg"></span></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send it</button><p class="ok" id="fok" role="status"></p>
+    </form>
+  </div>
+</div></section>
+</main>
+<footer class="lab"><span>&copy; 2026 The 53rd Card</span><span>Card art: Sola Busca tarot, Italy, c. 1491, public domain</span><a class="u" href="#top">Back to the top</a></footer>
+
+<div class="cs" id="cs" role="dialog" aria-modal="true" aria-label="Case study"></div>
+<div class="book" id="book" role="dialog" aria-modal="true" aria-label="Your deck"></div>
+<div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Jump to"><div class="box"><input id="cq" type="text" placeholder="Jump to a project or section" autocomplete="off" aria-label="Jump to a project or section"><ul id="cl"></ul></div></div>
+<div id="giftbar"></div>
+<noscript><p style="padding:90px 24px;max-width:640px">This portfolio needs JavaScript to deal its cards. In short: a multidisciplinary builder working across engineering, AI and automation, web and design.</p></noscript>
+
+<script src="data.js?v=3"></script>
+<script src="cards.js?v=2"></script>
+<script src="deck.js?v=4"></script>
+<script src="gifts.js?v=3"></script>
+<script src="app.js?v=7"></script>
+</body>
+</html>
