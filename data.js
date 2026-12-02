@@ -1191,5 +1191,27 @@ window.PORTFOLIO = {
         "Figma, Blender, AI agents."
       ]
     ]
-  }
+  },
+  "tombs": [
+    {
+      "title": "The satin ribbon",
+      "date": "27 Nov 2026",
+      "lesson": "A ribbon down every chapter looked clever and read as immature. Removing it made the page calmer."
+    },
+    {
+      "title": "Crumbs on click",
+      "date": "27 Nov 2026",
+      "lesson": "The brief was design, not extra animation. If it is not asked for, it is clutter."
+    },
+    {
+      "title": "The DNA helix",
+      "date": "27 Nov 2026",
+      "lesson": "A literal helix on a bakery page said nothing about bread. The idea must belong to the subject."
+    },
+    {
+      "title": "Image to 3D",
+      "date": "Oct 2026",
+      "lesson": "Researched and planned, never built. Some routes are worth closing before spending a week on them."
+    }
+  ]
 };
